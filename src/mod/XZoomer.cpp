@@ -1,32 +1,32 @@
-#include "mod/MyMod.h"
+#include "mod/XZoomer.h"
 
 #include "ll/api/mod/RegisterHelper.h"
 
-namespace my_mod {
+namespace xzoomer {
 
-MyMod& MyMod::getInstance() {
-    static MyMod instance;
+XZoomer& XZoomer::getInstance() {
+    static XZoomer instance;
     return instance;
 }
 
-bool MyMod::load() {
+bool XZoomer::load() {
     getSelf().getLogger().debug("Loading...");
     // Code for loading the mod goes here.
     return true;
 }
 
-bool MyMod::enable() {
+bool XZoomer::enable() {
     getSelf().getLogger().debug("Enabling...");
     // Code for enabling the mod goes here.
     return true;
 }
 
-bool MyMod::disable() {
+bool XZoomer::disable() {
     getSelf().getLogger().debug("Disabling...");
     // Code for disabling the mod goes here.
     return true;
 }
 
-} // namespace my_mod
+} // namespace xzoomer
 
-LL_REGISTER_MOD(my_mod::MyMod, my_mod::MyMod::getInstance());
+LL_REGISTER_MOD(xzoomer::XZoomer, xzoomer::XZoomer::getInstance());
