@@ -1,0 +1,51 @@
+{
+  "format_version": 3,
+  "format_uuid": "82efcb02-e45b-4869-a09a-26b294a3c9e0",
+  "tooth": "github.com/voximir-p/xzoomer",
+  "version": "1.0.0",
+  "info": {
+    "name": "XZoomer",
+    "description": "A super customizable zoom mod",
+    "tags": [
+      "platform:levilamina",
+      "type:mod"
+    ],
+    "avatar_url": "https://example.com/xzoomer/avatar.png"
+  },
+  "variants": [
+    {
+      "label": "client",
+      "platform": "win-x64",
+      "dependencies": {
+        "github.com/LiteLDev/LeviLamina#client": "1.9.*"
+      },
+      "assets": [
+        {
+          "type": "zip",
+          "urls": [
+            "https://{{tooth}}/releases/download/v{{version}}/levilamina-mod-template-client-windows-x64.zip"
+          ],
+          "placements": [
+            {
+              "type": "dir",
+              "src": "xzoomer/",
+              "dest": "mods/xzoomer/"
+            }
+          ]
+        }
+      ],
+      "preserve_files": [],
+      "remove_files": [],
+      "scripts": {
+        "pre_install": [],
+        "install": [],
+        "post_install": [],
+        "pre_pack": [],
+        "post_pack": [],
+        "pre_uninstall": [],
+        "uninstall": [],
+        "post_uninstall": []
+      }
+    }
+  ]
+}
